@@ -4,11 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dudu Technology</title>
+<link rel="canonical" href="https://ajemalencho8.github.io/Dudu-Technology-Web/">
 <meta name="claude:search" content="B2B website for Dudu Technology covering software, ERP, consultancy, support and IT hardware import. Visitors estimate project scope, build a hardware quote request, compare support tiers, try a demo client portal and request a discovery call.">
 <meta name="description" content="Dudu Technology advises, builds, runs and equips business technology: custom software, ERP, IT consultancy, support and hardware import.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Dudu Technology">
+<meta property="og:description" content="Dudu Technology advises, builds, runs and equips business technology: custom software, ERP, IT consultancy, support and hardware import.">
+<meta property="og:url" content="https://ajemalencho8.github.io/Dudu-Technology-Web/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Dudu Technology">
+<meta name="twitter:description" content="Dudu Technology advises, builds, runs and equips business technology: custom software, ERP, IT consultancy, support and hardware import.">
 <script type="application/ld+json" id="ld">
 {"@context":"https://schema.org","@graph":[
-{"@type":"Organization","@id":"#org","name":"Dudu Technology","description":"Custom software, ERP, IT consultancy, technical support and IT hardware import.","areaServed":["Ethiopia","East Africa"]},
+{"@type":"Organization","@id":"#org","name":"Dudu Technology","url":"https://ajemalencho8.github.io/Dudu-Technology-Web/","description":"Custom software, ERP, IT consultancy, technical support and IT hardware import.","areaServed":["Ethiopia","East Africa"],"contactPoint":{"@type":"ContactPoint","contactType":"sales","email":"dudutechnology@gmail.com","telephone":"0922143660"}},
 {"@type":"Service","name":"Custom software and ERP","serviceType":"Software development and ERP implementation","provider":{"@id":"#org"}},
 {"@type":"Service","name":"IT support","serviceType":"Managed support and annual maintenance","provider":{"@id":"#org"}},
 {"@type":"Service","name":"IT hardware import","serviceType":"IT infrastructure sourcing and import","provider":{"@id":"#org"}}]}
@@ -246,7 +254,7 @@ dialog form{display:grid;gap:12px}
 
 <script>
 /* ---- Settings: fill these in before launch ---- */
-const CONFIG={endpoint:'',email:'',phone:'',address:'',whatsapp:'',telegram:''};
+const CONFIG={endpoint:'',email:'dudutechnology@gmail.com',phone:'0922143660',address:'',whatsapp:'',telegram:''};
 
 const $=id=>document.getElementById(id), all=s=>[...document.querySelectorAll(s)];
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -446,7 +454,7 @@ const safeUrl=u=>/^https?:\/\//i.test(u)?u:'';
 const heads=all('#sla thead th').slice(1);
 const DEF={h1:$$('.hero h1').dataset.en,h1am:$$('.hero h1').dataset.am,lead:$$('.hero .lead').dataset.en,
  pillars:all('.pillars span').map(x=>x.textContent),tiers:heads.map(x=>x.textContent),
- email:'',phone:'',whatsapp:'',telegram:'',address:'',
+ email:CONFIG.email,phone:CONFIG.phone,whatsapp:CONFIG.whatsapp,telegram:CONFIG.telegram,address:CONFIG.address,
  faq:all('#faq details').map(d=>({q:d.querySelector('summary').textContent,a:d.querySelector('p').textContent}))};
 function $$(s){return document.querySelector(s)}
 
@@ -465,7 +473,7 @@ const PAGES={
 };
 const BOTS={search:['Googlebot','Bingbot','OAI-SearchBot','Claude-SearchBot','PerplexityBot'],user:['ChatGPT-User','Claude-User','Perplexity-User'],training:['GPTBot','ClaudeBot','Google-Extended','Applebot-Extended','CCBot']};
 const ALLBOTS=[...BOTS.search,...BOTS.user,...BOTS.training];
-const SEO={base:'',areas:'Ethiopia, East Africa, Worldwide',sameAs:'',og:'',
+const SEO={base:'https://ajemalencho8.github.io/Dudu-Technology-Web',areas:'Ethiopia, East Africa, Worldwide',sameAs:'',og:'',
  langs:[{code:'en',prefix:'',ready:true},{code:'en-ET',prefix:'/en-et',ready:false},{code:'am',prefix:'/am',ready:false},{code:'fr',prefix:'/fr',ready:false},{code:'sw',prefix:'/sw',ready:false}],xdefault:'en',
  blocked:[...BOTS.training],pages:Object.fromEntries(Object.entries(PAGES).map(([k,p])=>[k,{title:p.title,description:p.description,answer:p.answer,verified:''}]))};
 function cleanSeo(s){
