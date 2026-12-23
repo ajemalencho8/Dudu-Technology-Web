@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dudu Technology</title>
+<meta name="claude:search" content="B2B website for Dudu Technology covering software, ERP, consultancy, support and IT hardware import. Visitors estimate project scope, build a hardware quote request, compare support tiers, try a demo client portal and request a discovery call.">
+<meta name="description" content="Dudu Technology advises, builds, runs and equips business technology: custom software, ERP, IT consultancy, support and hardware import.">
+<script type="application/ld+json" id="ld">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"#org","name":"Dudu Technology","description":"Custom software, ERP, IT consultancy, technical support and IT hardware import.","areaServed":["Ethiopia","East Africa"]},
+{"@type":"Service","name":"Custom software and ERP","serviceType":"Software development and ERP implementation","provider":{"@id":"#org"}},
+{"@type":"Service","name":"IT support","serviceType":"Managed support and annual maintenance","provider":{"@id":"#org"}},
+{"@type":"Service","name":"IT hardware import","serviceType":"IT infrastructure sourcing and import","provider":{"@id":"#org"}}]}
+</script>
+<style>
+/* layout: editorial grid; numbered pillars; tool panels with a sticky summary */
+:root{--bg:#f5f7f6;--surface:#fff;--alt:#e9efee;--ink:#0c2329;--muted:#47606a;--line:#cfdbda;--brand:#0a626a;--on-brand:#fff;--accent:#f0a232;--ok:#17704a;--warn:#8a5300;--display:'Sora',system-ui,sans-serif;--body:'Source Sans 3',system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#09191d;--surface:#10262b;--alt:#0d2126;--ink:#e8f2f1;--muted:#a3bcc0;--line:#27484f;--brand:#55c6cb;--on-brand:#05191c;--ok:#5fd3a0;--warn:#f4b65c}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#09191d;--surface:#10262b;--alt:#0d2126;--ink:#e8f2f1;--muted:#a3bcc0;--line:#27484f;--brand:#55c6cb;--on-brand:#05191c;--ok:#5fd3a0;--warn:#f4b65c}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:76px}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--body);overflow-wrap:anywhere}
+h1,h2,h3,h4{font-family:var(--display);line-height:1.18;margin:0 0 .5em;text-wrap:balance;overflow-wrap:break-word}h2{font-size:clamp(1.6rem,3.5vw,2.4rem)}h3{font-size:1.15rem}p{margin:0 0 1em}a{color:var(--brand)}
+.wrap{max-width:1140px;margin:auto;padding:0 20px}section{padding:72px 0;border-top:1px solid var(--line)}.lead{color:var(--muted);max-width:40em}
+.btn,.chip{font:600 1rem/1.2 var(--body);cursor:pointer;border-radius:6px;border:1.5px solid var(--brand);min-height:44px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:10px 20px;background:var(--brand);color:var(--on-brand);text-decoration:none}.btn.alt{background:transparent;color:var(--brand)}
+.chip{padding:8px 14px;background:var(--surface);color:var(--ink);border-color:var(--line)}.chip[aria-pressed="true"],.chip[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:22px;min-width:0}
+.tag{display:inline-block;font-size:.85rem;font-weight:600;border:1px solid var(--line);border-radius:99px;padding:1px 10px}
+.demo{display:inline-block;background:var(--accent);color:#1d1200;font-weight:600;font-size:.85rem;border-radius:4px;padding:1px 10px;margin-bottom:12px}
+label{display:flex;flex-direction:column;gap:4px;font-weight:600;min-width:0}fieldset{border:0;padding:0;margin:0 0 20px;min-width:0}legend{font-weight:600;margin-bottom:8px}
+input,select,textarea{font:inherit;width:100%;min-width:0;min-height:44px;padding:8px 10px;background:var(--surface);color:var(--ink);border:1px solid var(--muted);border-radius:6px}
+input[type=checkbox],input[type=radio]{width:20px;height:20px;min-height:0;flex:none;accent-color:var(--brand)}
+.check{flex-direction:row;align-items:center;gap:10px;font-weight:400;min-height:36px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}[hidden]{display:none!important}
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:.95rem}th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}thead th{font-family:var(--display);font-size:.9rem}
+details{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px 18px;margin-bottom:8px}summary{cursor:pointer;font-weight:600;min-height:32px}
+pre{white-space:pre-wrap;word-break:break-word;background:var(--alt);padding:14px;border-radius:8px;font-size:.82rem;max-height:320px;overflow:auto;margin:12px 0}
+header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:66px}
+.logo{display:flex;align-items:center;gap:8px;font:700 1.05rem var(--display);color:var(--ink);text-decoration:none;white-space:nowrap}
+nav{display:flex;gap:16px;font-size:.95rem;font-weight:600}nav a{color:var(--muted);text-decoration:none}
+#menu{display:none}
+@media(max-width:1240px){nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--surface);border-bottom:1px solid var(--line);flex-direction:column;padding:8px 20px 16px;max-height:80vh;overflow:auto}nav.open{display:flex}nav a{padding:8px 0}#menu{display:inline-flex}}
+@media(max-width:560px){.bar .book{display:none}}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:56px;padding-top:72px;padding-bottom:72px;align-items:center}.hero h1{font-size:clamp(2.2rem,5.4vw,3.9rem);letter-spacing:-.02em}
+.pillars{list-style:none;margin:0;padding:0;border-top:3px solid var(--ink)}.pillars li{border-bottom:1px solid var(--line)}
+.pillars a{display:grid;grid-template-columns:96px 1fr;gap:12px;padding:18px 0;text-decoration:none;color:var(--ink)}.pillars b{font:700 1.3rem var(--display);color:var(--brand)}
+.split{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:22px;align-items:start}
+.summary{position:sticky;top:84px;border-top:4px solid var(--accent)}.big{font:700 1.7rem var(--display)}
+@media(max-width:860px){.hero,.split{grid-template-columns:minmax(0,1fr)}.summary{position:static}}
+#mini{position:sticky;bottom:0;z-index:5;display:none;background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:8px 8px 0 0;justify-content:space-between;align-items:center;gap:8px;margin-top:10px}
+@media(max-width:860px){#mini{display:flex}}
+.bom{display:grid;grid-template-columns:1.2fr 2fr 80px 44px;gap:8px;margin-bottom:10px;align-items:end}
+@media(max-width:640px){.bom{grid-template-columns:1fr 80px 44px;border-bottom:1px solid var(--line);padding-bottom:10px}.bom label:nth-child(2){grid-column:1/-1;grid-row:2}}
+.arch{display:grid;gap:10px}.layer{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.status{font-weight:600}.ok{color:var(--ok)}.wait{color:var(--warn)}
+dialog{width:min(560px,calc(100vw - 24px));max-height:92vh;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);padding:22px}dialog::backdrop{background:#000a}
+dialog form{display:grid;gap:12px}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+.frame{display:block;position:relative;overflow:hidden;border-radius:10px;background:var(--alt);width:100%;margin:0}
+.r169{aspect-ratio:16/9}.r43{aspect-ratio:4/3}.r11{aspect-ratio:1/1}.r45{aspect-ratio:4/5}
+.frame picture,.frame img{display:block;width:100%;height:100%}.frame img{object-fit:cover}
+.ph{display:flex;align-items:center;justify-content:center;text-align:center;padding:12px;border:2px dashed var(--muted);color:var(--muted);font-weight:600}
+.founder{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:32px;align-items:start}
+.techgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;align-items:start}.diagram{display:block;width:100%;aspect-ratio:16/9}
+@media(max-width:760px){.founder,.techgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap bar">
+<a class="logo" href="#top"><svg width="32" height="32" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="8" fill="#0a626a"/><path d="M10 9h7a8 8 0 010 16h-7z" fill="none" stroke="#fff" stroke-width="3.5"/><circle cx="17" cy="17" r="3" fill="#f0a232"/></svg>Dudu Technology</a>
+<nav id="nav" aria-label="Main">
+<a href="#services" data-am="አገልግሎቶች">Services</a><a href="#technology" data-am="ቴክኖሎጂ">Technology</a><a href="#founder" data-am="መሥራች">Founder</a><a href="#configure" data-am="ግምት ማስያ">Configurator</a><a href="#cases" data-am="ምሳሌዎች">Case studies</a><a href="#rfq" data-am="የዕቃ ጥያቄ">RFQ / Import</a><a href="#portal" data-am="የደንበኛ መግቢያ">Portal preview</a><a href="#faq" data-am="ጥያቄዎች">FAQ</a>
+</nav>
+<div class="row" style="flex-wrap:nowrap">
+<button class="chip" id="lang" type="button" lang="am">አማ</button>
+<button class="btn book" type="button" data-open="Software" data-am="ውይይት ይያዙ">Book discovery</button>
+<button class="chip" id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+</div>
+</div>
+</header>
+
+<main id="top">
+<div class="wrap hero">
+<div>
+<h1 data-am="ለንግድዎ ቴክኖሎጂ፦ እንመክራለን፣ እንገነባለን፣ እናስተዳድራለን፣ እናቀርባለን">One partner for the systems your business runs on</h1>
+<p class="lead" data-am="ሶፍትዌር፣ ERP፣ ማማከር፣ የቴክኒክ ድጋፍ እና የIT መሣሪያ ማስመጣት ለኢትዮጵያ እና ለምስራቅ አፍሪካ ድርጅቶች።">Software, ERP, consultancy, support and IT hardware import for organisations in Ethiopia, East Africa and international B2B partners.</p>
+<div class="row"><button class="btn" type="button" data-open="Software" data-am="ውይይት ይያዙ">Book discovery</button><a class="btn alt" href="#configure" data-am="ፕሮጀክትዎን ይገምቱ">Estimate your project</a></div>
+</div>
+<ul class="pillars">
+<li><a href="#services"><b>Advise</b><span>Assessments, roadmaps and tender specifications before you spend.</span></a></li>
+<li><a href="#configure"><b>Build</b><span>Web, mobile, ERP and governed automation.</span></a></li>
+<li><a href="#sla"><b>Run</b><span>Support agreements, backups and security checks.</span></a></li>
+<li><a href="#rfq"><b>Equip</b><span>Servers, networks and end-user hardware, sourced and installed.</span></a></li>
+</ul>
+</div>
+
+<div class="wrap" style="max-width:1000px;padding-bottom:56px"><div id="office"></div></div>
+
+<section id="services"><div class="wrap">
+<h2 data-am="አገልግሎቶች">Services</h2>
+<div class="grid">
+<article class="card"><span class="tag">Advise</span><h3>IT consultancy</h3><p>For founders and CFOs who need a plan and a budget: current-state review, roadmap, vendor comparison and procurement specifications.</p><button class="btn alt" type="button" data-open="Software">Discuss a plan</button></article>
+<article class="card"><span class="tag">Build</span><h3>Software and ERP</h3><p>For operations leaders replacing spreadsheets: websites, apps, ERP modules, data migration, integrations and training.</p><button class="btn alt" type="button" data-open="ERP">Discuss a build</button></article>
+<article class="card"><span class="tag">Run</span><h3>Technical support</h3><p>For IT directors who need cover: remote and on-site support, annual maintenance, backup tests and patching.</p><button class="btn alt" type="button" data-open="Support">Discuss support</button></article>
+<article class="card"><span class="tag">Equip</span><h3>IT hardware import</h3><p>For teams buying infrastructure: sourcing, shipping and customs coordination, installation and warranty handling.</p><button class="btn alt" type="button" data-open="Import">Discuss an order</button></article>
+</div></div></section>
+
+<section id="technology"><div class="wrap">
+<h2 data-am="ቴክኖሎጂና አርክቴክቸር">Technology and architecture</h2>
+<p class="lead">Approaches we would scope for your project. The right stack is agreed during discovery.</p>
+<div class="row" role="tablist" aria-label="Technology area" id="ttabs" style="margin-bottom:18px"></div>
+<div id="tbody" role="tabpanel"></div>
+</div></section>
+
+<section id="founder"><div class="wrap">
+<h2 data-am="አመራር">Leadership</h2>
+<div class="card" id="fcard"></div>
+</div></section>
+
+<section id="configure"><div class="wrap">
+<h2 data-am="የፕሮጀክት ግምት ማስያ">Scope configurator</h2>
+<p class="lead">Choose what you need to see an indicative timeline and delivery model. A written quote follows discovery.</p>
+<div class="row" role="tablist" aria-label="Project type" id="tabs" style="margin-bottom:18px"></div>
+<div class="split">
+<div class="card" id="panel" role="tabpanel"></div>
+<aside class="card summary" id="summary" aria-live="polite"></aside>
+</div>
+<div id="mini"><span id="miniText"></span><a href="#summary" style="color:inherit;font-weight:600">View summary</a></div>
+</div></section>
+
+<section id="rfq"><div class="wrap">
+<h2 data-am="የIT መሣሪያ ዋጋ ጥያቄ">Hardware import and quote request</h2>
+<p class="lead">List what you need. We confirm availability, price and lead time in a written quotation.</p>
+<div class="split">
+<form class="card" id="rfqForm">
+<div id="lines"></div>
+<button class="btn alt" type="button" id="add">Add line item</button>
+<div class="grid" style="margin:18px 0">
+<label>Warranty<select id="warranty"><option>Manufacturer standard</option><option>Extended, 3 years</option><option>Extended, 5 years</option></select></label>
+<label>Returns (RMA) handling<select id="rma"><option>Return to depot</option><option>Advance replacement, where the maker offers it</option><option>On-site swap under support agreement</option></select></label>
+<label>Delivery city<input id="city" required placeholder="City"></label>
+<label>Your name<input id="rname" required autocomplete="name"></label>
+<label>Email or phone<input id="rreach" required></label>
+</div>
+<button class="btn" type="submit">Submit request</button>
+<div id="rfqResult" role="status"></div>
+<details style="margin:14px 0 0"><summary>Preview request data</summary><pre id="payload"></pre></details>
+</form>
+<div class="card"><h3>Import stages</h3><p class="lead">Typical planning ranges, not promises. Supplier stock, shipping mode, foreign-currency approval and customs can change them.</p><div id="stages"></div></div>
+</div></div></section>
+
+<section id="cases"><div class="wrap">
+<h2 data-am="ምሳሌዎች">Case studies</h2>
+<p class="demo">Illustrative scenarios with demo figures, not client results</p>
+<div class="row" id="fInd" role="group" aria-label="Filter by industry" style="margin-bottom:8px"></div>
+<div class="row" id="fPil" role="group" aria-label="Filter by pillar" style="margin-bottom:18px"></div>
+<div class="grid" id="caseList" aria-live="polite"></div>
+</div></section>
+
+<section id="architecture"><div class="wrap">
+<h2>ERP and integration matrix</h2>
+<p class="lead">Examples of systems we would scope. Each integration depends on the provider's API and approval; names do not imply partnership.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Integration matrix"><table>
+<thead><tr><th>Area</th><th>Example systems</th><th>Method</th><th>ERP modules</th></tr></thead>
+<tbody>
+<tr><th>Accounting</th><td>Odoo, ERPNext, QuickBooks</td><td>API or scheduled import</td><td>Finance, Sales, Purchasing</td></tr>
+<tr><th>Payments</th><td>Telebirr, CBE Birr, Chapa, bank files</td><td>Payment API, reconciliation files</td><td>Finance, Sales</td></tr>
+<tr><th>Inventory</th><td>Barcode scanners, point of sale</td><td>Device and REST integration</td><td>Stock, Purchasing, Sales</td></tr>
+<tr><th>SSO and identity</th><td>Microsoft Entra ID, Google Workspace, Keycloak</td><td>OpenID Connect or SAML</td><td>All modules, HR</td></tr>
+</tbody></table></div>
+<h3 style="margin-top:36px">Reference architecture</h3>
+<p class="lead">Select a part to see what it does.</p>
+<div class="arch" id="arch"></div>
+<p class="card" id="archInfo" aria-live="polite" style="margin-top:12px"></p>
+</div></section>
+
+<section id="sla"><div class="wrap">
+<h2>Support tiers</h2>
+<p class="lead">Proposed targets. Final response and resolution times are set in your signed agreement.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Support tier comparison"><table>
+<thead><tr><th>Commitment</th><th>Essential</th><th>Business</th><th>Critical</th></tr></thead>
+<tbody>
+<tr><th>Coverage</th><td>Business hours</td><td>Extended hours, 6 days</td><td>24/7 for critical faults</td></tr>
+<tr><th>Critical response</th><td>4 business hours</td><td>2 hours</td><td>30 minutes</td></tr>
+<tr><th>Critical resolution or workaround</th><td>2 business days</td><td>1 business day</td><td>8 hours</td></tr>
+<tr><th>Backup checks</th><td>Monthly review</td><td>Weekly, quarterly restore test</td><td>Daily, monthly restore test</td></tr>
+<tr><th>Security checklist</th><td>Patching, antivirus</td><td>Adds access review, MFA check</td><td>Adds log monitoring, incident drill</td></tr>
+<tr><th>Hardware lifecycle</th><td>Asset list</td><td>Warranty tracking, annual refresh plan</td><td>Spares plan, quarterly refresh review</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section id="portal"><div class="wrap">
+<h2 data-am="የደንበኛ መግቢያ ናሙና">Client portal preview</h2>
+<p class="demo">Demo workspace with sample data. No real accounts.</p>
+<div class="card"><div class="row" role="tablist" aria-label="Portal view" id="ptabs" style="margin-bottom:16px"></div><div id="pbody" role="tabpanel"></div></div>
+</div></section>
+
+<section id="proof" hidden><div class="wrap">
+<h2 data-am="ደንበኞችና ምስክርነቶች">Clients and testimonials</h2>
+<p class="lead">Only delivered and verified work appears here.</p>
+<p id="counter" class="status"></p>
+<div class="grid" id="clients"></div>
+<div class="grid" id="quotes" style="margin-top:18px"></div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+<h2 data-am="ተደጋጋሚ ጥያቄዎች">Frequently asked questions</h2>
+<details><summary>What does Dudu Technology do?</summary><p>Dudu Technology provides IT consultancy, website and app development, ERP implementation, technical support and IT hardware import.</p></details>
+<details><summary>How is a project priced?</summary><p>After a discovery call you receive a written scope, timeline and quotation. The configurator on this page gives timelines only.</p></details>
+<details><summary>How long does an ERP rollout take?</summary><p>It depends mainly on the number of modules, users, data quality and integrations. Use the configurator for an indicative range.</p></details>
+<details><summary>Can you import specific hardware brands?</summary><p>Name the brand and model in your quote request. We confirm availability, genuine-warranty terms and lead time before you order.</p></details>
+<details><summary>Do AI features make decisions on their own?</summary><p>Our proposed design keeps a person approving actions that change money, stock or records, with access limits and an audit log.</p></details>
+<details><summary>Do you support systems you did not build?</summary><p>Yes, after an assessment of their condition, documentation and licences.</p></details>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<h2 data-am="እንነጋገር">Talk to us</h2>
+<p class="lead">Tell us which problem you want solved first.</p>
+<div class="row" style="margin-bottom:16px"><button class="btn" type="button" data-open="Software">Software</button><button class="btn" type="button" data-open="ERP">ERP</button><button class="btn" type="button" data-open="Support">Support</button><button class="btn" type="button" data-open="Import">Import</button></div>
+<div class="row" id="contacts"></div>
+<details style="margin-top:28px"><summary>Developer notes: structured data and go-live</summary>
+<p>This Organization and Service JSON-LD is in the page head. Add url, logo, telephone, email and address once confirmed. To receive requests, set <code>CONFIG.endpoint</code> to your form service or API and host the file on your domain.</p><pre id="ldView"></pre></details>
+</div></section>
+</main>
+<footer class="wrap" style="padding-top:24px;padding-bottom:32px;border-top:1px solid var(--line);color:var(--muted)">© 2026 Dudu Technology · <button type="button" class="chip" id="adminOpen">Admin CMS</button></footer>
+
+<dialog id="dlg" aria-labelledby="dTitle">
+<div class="row" style="justify-content:space-between"><h3 id="dTitle">Book a discovery call</h3><button class="chip" type="button" id="close">Close</button></div>
+<form id="inq">
+<label>I need help with<select id="intent"><option>Software</option><option>ERP</option><option>Support</option><option>Import</option></select></label>
+<p id="route" class="lead" style="margin:0"></p>
+<fieldset style="margin:0"><legend>Preferred day (East Africa Time)</legend><div class="row" id="days"></div></fieldset>
+<fieldset style="margin:0"><legend>Preferred time</legend><div class="row" id="times"></div></fieldset>
+<label>Your name<input id="iname" required autocomplete="name"></label>
+<label>Organisation<input id="iorg" autocomplete="organization"></label>
+<label>Email or phone<input id="ireach" required></label>
+<label>Details<textarea id="imsg" rows="3"></textarea></label>
+<button class="btn" type="submit">Request this slot</button>
+<div id="inqResult" role="status"></div>
+</form>
+</dialog>
+
+<script>
+/* ---- Settings: fill these in before launch ---- */
+const CONFIG={endpoint:'',email:'',phone:'',address:'',whatsapp:'',telegram:''};
+
+const $=id=>document.getElementById(id), all=s=>[...document.querySelectorAll(s)];
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const opts=(list,sel)=>list.map(o=>`<option${o===sel?' selected':''}>${esc(o)}</option>`).join('');
+function tabs(el,names,current,pick){
+  el.innerHTML=names.map((n,i)=>`<button type="button" class="chip" role="tab" aria-selected="${i===current}" tabindex="${i===current?0:-1}">${n}</button>`).join('');
+  [...el.children].forEach((b,i)=>{b.onclick=()=>{pick(i);el.children[i].focus()};b.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();el.children[(i+d+names.length)%names.length].click()}}});
+}
+
+/* ---- Submission: only reports success when a server confirms it ---- */
+async function send(payload,out){
+  const ref='DT-'+Date.now().toString(36).toUpperCase().slice(-6);
+  if(!CONFIG.endpoint){out.innerHTML=`<p class="card" style="margin-top:12px"><b class="wait">Preview only: not sent.</b><br>Reference ${ref}. This site is not connected to an inbox yet, so nobody has received this request.</p>`;return}
+  out.textContent='Sending…';
+  try{const r=await fetch(CONFIG.endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({ref,...payload})});if(!r.ok)throw 0;
+    out.innerHTML=`<p class="card"><b class="ok">Received.</b> Your reference is ${ref}.</p>`}
+  catch(e){out.innerHTML='<p class="wait status">The request did not send. Your entries are still here, so please try again.</p>'}
+}
+
+/* ---- Configurator (timeline ranges are planning assumptions) ---- */
+const TYPES=['Web / App','ERP','Support SLA','AI automation'];
+const WEB={'Company website':[2,4],'Web application':[8,14],'Mobile app':[10,16],'Web and mobile':[14,22]};
+const EXTRAS=['Online payments','Admin dashboard','Amharic and English','System integration'];
+const MODS=['Finance','Sales and CRM','Inventory','Purchasing','HR and payroll','Manufacturing'];
+const TIERS=['Essential','Business','Critical'];
+const AI=['Document search with sources (RAG)','ERP copilot','Approval workflow automation'];
+const GUARDS=['Human approval before changes','Role-based access','Audit log','Answer quality testing'];
+const S={tab:0,web:'Web application',extras:[],mods:['Finance','Inventory'],seats:25,tier:'Business',assets:30,ai:[AI[0]],guards:GUARDS.slice(0,3)};
+const boxes=(key,list)=>list.map(x=>`<label class="check"><input type="checkbox" data-k="${key}" value="${x}"${S[key].includes(x)?' checked':''}>${x}</label>`).join('');
+const radios=(key,list)=>list.map(x=>`<label class="check"><input type="radio" name="${key}" data-k="${key}" value="${x}"${S[key]===x?' checked':''}>${x}</label>`).join('');
+const num=(key,label,max)=>`<label>${label}<input type="number" data-k="${key}" min="1" max="${max}" value="${S[key]}" id="n-${key}"></label>`;
+function estimate(){
+  if(S.tab===0){const [a,b]=WEB[S.web],n=S.extras.length;return{time:`${a+n}–${b+n*2} weeks`,model:'Fixed scope, delivered in 2-week reviews',items:[S.web,...S.extras]}}
+  if(S.tab===1){const n=S.mods.length,s=S.seats>100?6:S.seats>30?3:0;return{time:n?`${4+n*2+s}–${8+n*4+s*2} weeks`:'Select a module',model:'Phased rollout, finance or core module first',items:[...S.mods,S.seats+' user seats']}}
+  if(S.tab===2){return{time:S.assets>100?'3–5 weeks to onboard':'1–3 weeks to onboard',model:'Annual maintenance agreement',items:[S.tier+' tier',S.assets+' supported devices']}}
+  const n=S.ai.length;return{time:n?`${4+n*2}–${7+n*4} weeks`:'Select a use case',model:'Pilot on limited data, then staged release',items:[...S.ai,...S.guards]};
+}
+function summary(){
+  const e=estimate();
+  $('summary').innerHTML=`<h3>Your scope</h3><div class="big">${e.time}</div><p class="lead">Indicative, confirmed after discovery</p><p><b>Delivery model</b><br>${e.model}</p><ul>${e.items.map(i=>`<li>${esc(i)}</li>`).join('')}</ul><button type="button" class="btn" id="use">Discuss this scope</button>`;
+  $('miniText').textContent=e.time;
+  $('use').onclick=()=>openInquiry(['Software','ERP','Support','Software'][S.tab],`${TYPES[S.tab]} scope: ${e.items.join(', ')}. Indicative: ${e.time}.`);
+}
+function configurator(){
+  tabs($('tabs'),TYPES,S.tab,i=>{S.tab=i;configurator()});
+  $('panel').innerHTML=[
+    `<fieldset><legend>What are you building?</legend>${radios('web',Object.keys(WEB))}</fieldset><fieldset><legend>Add-ons</legend>${boxes('extras',EXTRAS)}</fieldset>`,
+    `<fieldset><legend>Modules</legend>${boxes('mods',MODS)}</fieldset>${num('seats','User seats',5000)}`,
+    `<fieldset><legend>Tier</legend>${radios('tier',TIERS)}</fieldset>${num('assets','Devices to support',5000)}<p><a href="#sla">Compare tiers</a></p>`,
+    `<fieldset><legend>Use cases</legend>${boxes('ai',AI)}</fieldset><fieldset><legend>Guardrails</legend>${boxes('guards',GUARDS)}</fieldset>`][S.tab];
+  summary();
+}
+$('panel').addEventListener('input',e=>{const {k}=e.target.dataset;if(!k)return;const t=e.target;
+  if(t.type==='checkbox')S[k]=t.checked?[...S[k],t.value]:S[k].filter(x=>x!==t.value);
+  else if(t.type==='number')S[k]=Math.min(Math.max(Math.round(+t.value)||1,1),+t.max);
+  else S[k]=t.value;
+  summary();
+});
+
+/* ---- RFQ builder ---- */
+const CATS=['Server','Network switch or router','Firewall','Laptop or desktop','Storage','UPS and power','Other'];
+let lines=[{cat:'Laptop or desktop',spec:'',qty:10}];
+function payload(){return{type:'rfq',items:lines.map(l=>({category:l.cat,spec:l.spec,quantity:l.qty})),warranty:$('warranty').value,rma:$('rma').value,city:$('city').value,contact:{name:$('rname').value,reach:$('rreach').value}}}
+const preview=()=>{$('payload').textContent=JSON.stringify(payload(),null,2);$('rfqResult').innerHTML=''};
+function drawLines(){
+  $('lines').innerHTML=lines.map((l,i)=>`<div class="bom" data-i="${i}"><label>Item<select data-f="cat">${opts(CATS,l.cat)}</select></label><label>Target specification<input data-f="spec" required value="${esc(l.spec)}" placeholder="Model, CPU, RAM, ports"></label><label>Qty<input data-f="qty" type="number" min="1" required value="${l.qty}"></label><button type="button" class="chip" aria-label="Remove line ${i+1}" style="padding:0"${lines.length<2?' disabled':''}>✕</button></div>`).join('');
+  all('#lines .bom button').forEach((b,i)=>b.onclick=()=>{lines.splice(i,1);drawLines()});preview();
+}
+$('rfqForm').addEventListener('input',e=>{const row=e.target.closest('.bom');if(row){const f=e.target.dataset.f;lines[row.dataset.i][f]=f==='qty'?+e.target.value:e.target.value}preview()});
+$('add').onclick=()=>{lines.push({cat:'Server',spec:'',qty:1});drawLines();all('#lines select').pop().focus()};
+$('rfqForm').onsubmit=e=>{e.preventDefault();send(payload(),$('rfqResult'))};
+$('stages').innerHTML=[['1. Quotation','3–7 days','We confirm specification, supplier, price and validity period.'],['2. Order and payment','1–4 weeks','Purchase order, deposit and any currency approval.'],['3. Supply and shipping','2–8 weeks','Air is faster; sea costs less for bulky equipment.'],['4. Customs clearance','1–4 weeks','Invoice, packing list, shipping document and any required permits are checked; duties are paid.'],['5. Install and hand over','2–10 days','Delivery, setup, serial numbers recorded and warranty registered.']].map(([t,d,x])=>`<details><summary>${t} · ${d}</summary><p>${x}</p></details>`).join('');
+
+/* ---- Case studies (demo content) ---- */
+const CASES=[
+ ['Distribution','Build','Stock and sales on one ERP','Stock count: 3 days','Same day','14 weeks','Odoo, Barcode, PostgreSQL'],
+ ['Manufacturing','Build','Production planning rollout','Monthly close: 15 days','6 days','20 weeks','ERPNext, MariaDB'],
+ ['Education','Equip','Campus network refresh','Coverage: 40% of rooms','95% of rooms','9 weeks','Wi-Fi, Switching, UPS'],
+ ['Healthcare','Run','Backup and support cover','Restore: untested','Tested monthly','3 weeks','Backups, MFA, Monitoring'],
+ ['Finance','Advise','Core systems roadmap','Vendors: 9 overlapping','5','6 weeks','Assessment, Tender spec'],
+ ['Distribution','Run','Branch IT helpdesk','Ticket response: 2 days','2 hours','4 weeks','Helpdesk, Remote support']];
+let fi='All',fp='All';
+function cases(){
+  [['fInd','All industries',[...new Set(CASES.map(c=>c[0]))],fi,v=>fi=v],['fPil','All pillars',['Advise','Build','Run','Equip'],fp,v=>fp=v]].forEach(([id,allName,list,cur,set])=>{
+    const el=$(id);el.innerHTML=['All',...list].map(v=>`<button type="button" class="chip" data-v="${v}" aria-pressed="${v===cur}">${v==='All'?allName:v}</button>`).join('');
+    [...el.children].forEach(b=>b.onclick=()=>{set(b.dataset.v);cases();el.querySelector(`[data-v="${b.dataset.v}"]`).focus()});
+  });
+  const shown=CASES.filter(c=>(fi==='All'||c[0]===fi)&&(fp==='All'||c[1]===fp));
+  $('caseList').innerHTML=shown.map(([ind,p,t,b,a,d,st])=>`<article class="card">${window.caseMedia?.(t)||''}<span class="tag">${p}</span> <span class="tag">${ind}</span> <span class="tag">Demo</span><h3 style="margin-top:12px">${t}</h3><p><b>Before:</b> ${b}<br><b>After:</b> ${a}<br><b>Migration or rollout:</b> ${d}</p><div class="row">${st.split(', ').map(x=>`<span class="tag">${x}</span>`).join('')}</div></article>`).join('')||'<p class="card">No scenario matches both filters. Choose “All industries” or “All pillars”.</p>';
+}
+
+/* ---- Architecture ---- */
+const ARCH=[[['Web portal','Where customers and staff work in a browser.'],['Mobile app','Field sales, stock counts and approvals on a phone.']],
+ [['Identity (SSO)','One sign-in, role-based access and multi-factor authentication.'],['API layer','Controlled connections between apps, ERP and outside services.']],
+ [['ERP core','The single record for finance, stock, sales and people.'],['AI assistant','Answers from permitted documents; a person approves any change.'],['Payments','Collects payments and returns results for reconciliation.']],
+ [['Database and backups','Encrypted data with scheduled, tested restores.'],['Servers and network','Cloud or on-site hardware, with power backup and monitoring.']]];
+$('arch').innerHTML=ARCH.map(l=>`<div class="layer">${l.map(([n,d])=>`<button type="button" class="chip" aria-pressed="false" data-d="${d}">${n}</button>`).join('')}</div>`).join('');
+all('#arch button').forEach(b=>b.onclick=()=>{all('#arch button').forEach(x=>x.setAttribute('aria-pressed',x===b));$('archInfo').innerHTML=`<b>${b.textContent}.</b> ${b.dataset.d}`});
+all('#arch button')[4].click();
+
+/* ---- Portal demo ---- */
+const table=(h,rows)=>`<div class="scroll" tabindex="0"><table><thead><tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map(x=>`<td>${x}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+const st=(t,ok)=>`<span class="status ${ok?'ok':'wait'}">${t}</span>`;
+const DEVICES={'DEMO-SRV-001':'Rack server · warranty to 30 Jun 2029 · Head office','DEMO-SW-014':'48-port switch · warranty to 15 Jan 2028 · Branch 2','DEMO-UPS-003':'UPS · warranty expired 1 Mar 2026 · replacement advised'};
+let pt=0;
+function portal(){
+  tabs($('ptabs'),['Milestones','Invoices and quotes','Warranty lookup','Tickets'],pt,i=>{pt=i;portal()});
+  $('pbody').innerHTML=[
+    table(['Milestone','Due','Status'],[['Discovery report','12 Nov 2026',st('Approved',1)],['Finance module','15 Jan 2027',st('In progress')],['Staff training','5 Feb 2027',st('Scheduled')]]),
+    table(['Document','Type','Status'],[['DEMO-Q-102','Quote, hardware',st('Awaiting approval')],['DEMO-INV-087','Invoice, milestone 1',st('Paid',1)],['DEMO-INV-093','Invoice, support',st('Due 10 Jan 2027')]]),
+    `<form id="lookup" class="row"><label style="flex:1 1 220px">Serial number<input id="serial" value="DEMO-SRV-001"></label><button class="btn" style="align-self:end">Look up</button></form><p id="found" role="status" style="margin-top:12px">Try DEMO-SRV-001, DEMO-SW-014 or DEMO-UPS-003.</p>`,
+    table(['Ticket','Issue','Priority','Status'],[['DEMO-T-311','Branch printer offline','Normal',st('Resolved',1)],['DEMO-T-318','ERP report export fails','High',st('Engineer assigned')],['DEMO-T-320','New user account','Low',st('Waiting for approval')]])][pt];
+  if(pt===2)$('lookup').onsubmit=e=>{e.preventDefault();$('found').textContent=DEVICES[$('serial').value.trim().toUpperCase()]||'No demo record with that serial number. Check the number and try again.'};
+}
+
+/* ---- Inquiry dialog ---- */
+const ROUTES={Software:'Goes to the software team: goals, users and budget range.',ERP:'Goes to the ERP lead: modules, users and current systems.',Support:'Goes to the support desk: devices, sites and urgency.',Import:'Goes to procurement: items, quantities and delivery city.'};
+let day='',time='';
+function pickRow(el,list,get,set){
+  el.innerHTML=list.map(v=>`<button type="button" class="chip" aria-pressed="${v===get()}">${v}</button>`).join('');
+  [...el.children].forEach(b=>b.onclick=()=>{set(b.textContent);[...el.children].forEach(x=>x.setAttribute('aria-pressed',x===b));$('inqResult').innerHTML=''});
+}
+function openInquiry(intent,msg){
+  $('intent').value=intent;$('route').textContent=ROUTES[intent];if(msg)$('imsg').value=msg;$('inqResult').innerHTML='';
+  const days=[],d=new Date();while(days.length<6){d.setDate(d.getDate()+1);if(d.getDay()%6)days.push(d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'}))}
+  pickRow($('days'),days,()=>day,v=>day=v);pickRow($('times'),['09:00','11:00','14:00','16:00'],()=>time,v=>time=v);
+  $('dlg').showModal();
+}
+all('[data-open]').forEach(b=>b.onclick=()=>openInquiry(b.dataset.open));
+$('close').onclick=()=>$('dlg').close();
+$('intent').onchange=e=>$('route').textContent=ROUTES[e.target.value];
+$('inq').onsubmit=e=>{e.preventDefault();
+  if(!day||!time){$('inqResult').innerHTML='<p class="wait status">Choose a day and a time first.</p>';return}
+  send({type:'discovery',intent:$('intent').value,day,time,name:$('iname').value,organisation:$('iorg').value,reach:$('ireach').value,details:$('imsg').value},$('inqResult'));
+};
+
+/* ---- Header, language, contacts, notes ---- */
+$('menu').onclick=()=>$('menu').setAttribute('aria-expanded',$('nav').classList.toggle('open'));
+$('nav').onclick=e=>{if(e.target.tagName==='A'){$('nav').classList.remove('open');$('menu').setAttribute('aria-expanded',false)}};
+let am=false;const translated=all('[data-am]');translated.forEach(e=>e.dataset.en=e.textContent);
+$('lang').onclick=()=>{am=!am;translated.forEach(e=>{e.textContent=am?e.dataset.am:e.dataset.en;e.lang=am?'am':'en'});$('lang').textContent=am?'EN':'አማ';$('lang').lang=am?'en':'am'};
+const C=CONFIG;
+$('contacts').innerHTML=[C.email&&`<a href="mailto:${C.email}">${C.email}</a>`,C.phone&&`<a href="tel:${C.phone}">${C.phone}</a>`,C.whatsapp&&`<a href="https://wa.me/${C.whatsapp}">WhatsApp</a>`,C.telegram&&`<a href="https://t.me/${C.telegram}">Telegram</a>`,C.address&&esc(C.address)].filter(Boolean).map(x=>`<span class="card">${x}</span>`).join('');
+$('ldView').textContent=JSON.stringify(JSON.parse($('ld').textContent),null,2);
+
+/* ---- Start, keeping entries across page updates ---- */
+function start(d){if(d&&d.S){Object.assign(S,d.S);lines=d.lines}configurator();drawLines();cases();portal()}
+window.claude?.hot?.snapshot(()=>({S,lines}));
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data);
+</script>
+<style>
+#admin{width:min(1080px,calc(100vw - 16px));height:94vh;padding:16px;overflow:auto}
+#admin h3{margin-top:8px}#admin form{display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}
+.two{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr))}
+.err{color:#b3261e;font-weight:600}:root[data-theme="dark"] .err{color:#ff9d95}@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .err{color:#ff9d95}}
+.note{border-left:4px solid var(--accent);padding:6px 12px;background:var(--alt)}
+button:disabled{opacity:.5;cursor:not-allowed}.thumb{max-width:100%;max-height:120px;object-fit:contain}
+</style>
+<dialog id="admin" aria-label="Admin CMS">
+<div class="row" style="justify-content:space-between"><h3>Admin CMS</h3><div class="row"><button type="button" class="chip" id="signout" hidden>Sign out</button><button type="button" class="chip" id="aclose">Close</button></div></div>
+<p class="note"><b>Prototype only.</b> The PIN is not security, and changes are saved in this browser only. Other visitors do not see them. Do not enter real confidential client data.</p>
+<form id="gate" style="max-width:360px">
+<label>Your name (for the activity log)<input id="who" required autocomplete="name"></label>
+<label>Demo PIN (2468)<input id="pin" type="password" inputmode="numeric" required></label>
+<p class="err" id="gerr" role="alert"></p>
+<button class="btn">Enter admin</button>
+</form>
+<div id="app" hidden>
+<div class="row" role="tablist" aria-label="Admin section" id="atabs" style="margin-bottom:14px"></div>
+<p id="amsg" role="status" class="status"></p>
+<div id="abody" role="tabpanel"></div>
+</div>
+</dialog>
+<script>
+(()=>{
+const KEY='dudu-cms-v1',STATUS=['Discovery','In Progress','UAT/Customs Cleared','Completed (Delivered)'],DONE=STATUS[3];
+const PERMS={Pending:'Pending Approval',Public:'Public',NDA:'NDA-Anon'};
+const ATYPES=['Logo','Hardware photo','Architecture diagram','Demo link','Spec sheet link','Configurator preset'];
+const IMG=['Logo','Hardware photo','Architecture diagram','Office / hero photo','Case study photo'];
+ATYPES.push('Office / hero photo','Case study photo');
+const VIEWS=['Cloud and edge','ERP and commerce','Governed AI','Security and lifecycle'];
+const FOCAL={Center:'50% 50%',Top:'50% 15%',Bottom:'50% 85%',Left:'20% 50%',Right:'80% 50%'};
+const isImg=v=>/^data:image\/(png|jpeg|webp|avif|svg\+xml);base64,/.test(v);
+const FOUNDER={name:'Founder name (to be added)',title:'Founder',bio:'Leads Dudu Technology across ERP, custom software, hardware import and support governance. Draft text: replace with your own biography before launch.',focus:'ERP, Custom software, Hardware import, SLA governance',credentials:'',links:'',data:'',url:'',alt:'',focal:'Center',ratio:'4:5'};
+const TECH=[['Containers','Package services so they run the same on cloud and on site.'],['Observability','Logs, metrics and traces with alerts.'],['Zero-downtime deploys','Rolling or blue-green releases with rollback.'],['Hybrid and edge','Local services that keep a branch working when the link drops.']].map(x=>[0,...x])
+ .concat([['Accounting and payments','Posting and reconciliation between systems.'],['Inventory sync','Stock kept consistent across sales channels.'],['REST APIs','Documented, access-controlled connections.'],['Webhooks','Events pushed to other systems, with retries.']].map(x=>[1,...x]))
+ .concat([['RAG pipelines','Answers drawn from permitted documents, with sources.'],['ERP copilots','Drafts entries and reports for a person to review.'],['Audit trails','A record of who asked, what was proposed and who approved.'],['Human-in-the-loop','Approval before anything changes money, stock or records.']].map(x=>[2,...x]))
+ .concat([['SSO and IAM','One sign-in, least-privilege roles and MFA.'],['Immutable backups','Copies that cannot be altered during the retention period.'],['Serial and warranty tracking','Each device linked to its owner, site and cover.'],['RMA workflows','Fault, return, replacement and closure tracked.']].map(x=>[3,...x]))
+ .map(([view,name,note],i)=>({id:'t'+i,view,name,note,version:1,state:'Published'}));
+const today=()=>{const d=new Date();return new Date(d-d.getTimezoneOffset()*6e4).toISOString().slice(0,10)};
+const uid=p=>p+Date.now().toString(36)+Math.random().toString(36).slice(2,5);
+const clone=o=>JSON.parse(JSON.stringify(o));
+const str=(v,n=600)=>String(v??'').slice(0,n);
+const safeUrl=u=>/^https?:\/\//i.test(u)?u:'';
+
+/* ---- Default content, read from the page as shipped ---- */
+const heads=all('#sla thead th').slice(1);
+const DEF={h1:$$('.hero h1').dataset.en,h1am:$$('.hero h1').dataset.am,lead:$$('.hero .lead').dataset.en,
+ pillars:all('.pillars span').map(x=>x.textContent),tiers:heads.map(x=>x.textContent),
+ email:'',phone:'',whatsapp:'',telegram:'',address:'',
+ faq:all('#faq details').map(d=>({q:d.querySelector('summary').textContent,a:d.querySelector('p').textContent}))};
+function $$(s){return document.querySelector(s)}
+
+const blankQ=()=>({quote:'',author:'',role:'',company:'',permission:'Pending',approvedBy:'',approvedOn:'',isPublished:false});
+const seed=()=>({version:1,founder:clone(FOUNDER),tech:clone(TECH),published:clone(DEF),draft:clone(DEF),assets:[],log:[],engagements:[
+ {id:'demo1',client:'[DEMO] Sample Distribution Co.',title:'[DEMO] Stock and sales ERP',kind:'Project',industry:'Distribution',status:DONE,completionDate:'2026-10-30',evidence:'DEMO-SIGNOFF-01',verified:true,logoId:'',isClientPublished:true,
+  testimonial:{quote:'[DEMO] The team delivered in stages and trained our staff before handover.',author:'[DEMO] A. Sample',role:'Operations Manager',company:'[DEMO] Sample Distribution Co.',permission:'Public',approvedBy:'[DEMO] written approval',approvedOn:'2026-11-06',isPublished:true}},
+ {id:'demo2',client:'[DEMO] Example Learning Centre',title:'[DEMO] Network hardware handover',kind:'Hardware import',industry:'Education',status:DONE,completionDate:'2026-12-04',evidence:'DEMO-HANDOVER-02',verified:true,logoId:'',isClientPublished:false,
+  testimonial:{...blankQ(),quote:'[DEMO] Equipment arrived with serial numbers recorded.',author:'[DEMO] B. Sample',role:'IT Lead',company:'[DEMO] Example Learning Centre'}},
+ {id:'demo3',client:'[DEMO] Placeholder Clinic',title:'[DEMO] Backup and support setup',kind:'Project',industry:'Healthcare',status:'In Progress',completionDate:'',evidence:'',verified:false,logoId:'',isClientPublished:false,testimonial:blankQ()}]});
+
+/* ---- The business rules: every render and save goes through these ---- */
+const delivered=e=>e.status===DONE&&/^\d{4}-\d\d-\d\d$/.test(e.completionDate)&&e.completionDate<=today();
+const canClient=e=>delivered(e)&&e.verified===true&&!!e.evidence.trim();
+const approval=t=>(t.permission==='Public'||t.permission==='NDA')&&t.approvedBy.trim()&&t.approvedOn?'Approved':'Pending';
+const leaks=e=>e.testimonial.permission==='NDA'&&[e.testimonial.quote,e.testimonial.role,e.industry].some(x=>x.toLowerCase().includes(e.client.replace('[DEMO]','').trim().toLowerCase()));
+const canQuote=e=>canClient(e)&&approval(e.testimonial)==='Approved'&&!!e.testimonial.quote.trim()&&!!e.testimonial.author.trim()&&!leaks(e);
+const enforce=e=>{if(!canClient(e))e.isClientPublished=false;if(!canQuote(e))e.testimonial.isPublished=false;return e};
+
+/* ---- Load, clean, save ---- */
+function clean(d){
+  if(!d||d.version!==1||!Array.isArray(d.engagements)||!Array.isArray(d.assets)||!Array.isArray(d.log)||!d.published||!d.draft)throw new Error('This is not a Dudu CMS backup.');
+  const content=c=>({h1:str(c.h1)||DEF.h1,h1am:str(c.h1am),lead:str(c.lead),
+    pillars:DEF.pillars.map((v,i)=>str(c.pillars?.[i]??v)),
+    tiers:(()=>{const t=DEF.tiers.map((v,i)=>str(c.tiers?.[i],30).replace(/[<>"'&]/g,'').trim()||v);return new Set(t).size===t.length?t:[...DEF.tiers]})(),
+    email:str(c.email,120),phone:str(c.phone,40),whatsapp:str(c.whatsapp,20).replace(/\D/g,''),telegram:str(c.telegram,40).replace(/[^\w]/g,''),address:str(c.address,200),
+    faq:(Array.isArray(c.faq)?c.faq:DEF.faq).slice(0,30).map(f=>({q:str(f.q,200),a:str(f.a,1200)}))});
+  const f={...FOUNDER,...(d.founder||{})};
+  return{version:1,founder:{name:str(f.name,80),title:str(f.title,80),bio:str(f.bio,700),focus:str(f.focus,200),credentials:str(f.credentials,400),links:str(f.links,600),data:isImg(f.data)?f.data:'',url:safeUrl(str(f.url,500)),alt:str(f.alt,200),focal:FOCAL[f.focal]?f.focal:'Center',ratio:f.ratio==='1:1'?'1:1':'4:5'},
+    tech:(Array.isArray(d.tech)?d.tech:TECH).slice(0,80).map(t=>({id:str(t.id,30).replace(/\W/g,''),view:[0,1,2,3].includes(t.view)?t.view:0,name:str(t.name,60),note:str(t.note,240),version:+t.version||1,state:['Draft','Published','Archived'].includes(t.state)?t.state:'Draft'})),
+    published:content(d.published),draft:content(d.draft),
+    log:d.log.slice(0,200).map(l=>({at:str(l.at,30),who:str(l.who,60),what:str(l.what,200)})),
+    assets:d.assets.map(a=>({id:str(a.id,30).replace(/\W/g,''),name:str(a.name,80),type:ATYPES.includes(a.type)?a.type:ATYPES[0],tags:str(a.tags,120),alt:str(a.alt,200),version:+a.version||1,state:['Draft','Published','Archived'].includes(a.state)?a.state:'Draft',url:safeUrl(str(a.url,500)),data:isImg(a.data)?a.data:'',small:isImg(a.small)?a.small:'',urlSmall:safeUrl(str(a.urlSmall,500)),urlAvif:safeUrl(str(a.urlAvif,500)),focal:FOCAL[a.focal]?a.focal:'Center',slot:str(a.slot,100),size:str(a.size,60),preset:str(a.preset,2000),history:(a.history||[]).slice(0,10).map(h=>str(h,120))})),
+    engagements:d.engagements.map(e=>{const t=e.testimonial||{};return enforce({id:str(e.id,30).replace(/\W/g,''),client:str(e.client,120),title:str(e.title,160),kind:e.kind==='Hardware import'?e.kind:'Project',industry:str(e.industry,60),status:STATUS.includes(e.status)?e.status:STATUS[0],completionDate:str(e.completionDate,10),evidence:str(e.evidence,120),verified:e.verified===true,logoId:str(e.logoId,30),isClientPublished:e.isClientPublished===true,
+      testimonial:{quote:str(t.quote),author:str(t.author,80),role:str(t.role,80),company:str(t.company,120),permission:PERMS[t.permission]?t.permission:'Pending',approvedBy:str(t.approvedBy,120),approvedOn:str(t.approvedOn,10),isPublished:t.isPublished===true}})})};
+}
+let db,user='';
+try{db=clean(JSON.parse(localStorage.getItem(KEY)))}catch(x){db=seed()}
+const say=(t,bad)=>{$('amsg').textContent=t;$('amsg').className=bad?'err':'status ok'};
+function commit(what,change){
+  const before=clone(db);change();db.engagements.forEach(enforce);
+  db.log.unshift({at:new Date().toISOString(),who:user,what});db.log.length=Math.min(db.log.length,200);
+  try{localStorage.setItem(KEY,JSON.stringify(db))}catch(x){
+    if(x.name==='QuotaExceededError'){db=before;say('Browser storage is full. Nothing was changed. Remove large assets first.',1);return false}
+    renderPublic();say(what+'. This browser blocks storage, so it will be lost on reload.',1);return true}
+  renderPublic();say(what+'.');return true;
+}
+
+/* ---- Public rendering ---- */
+let shownTiers=[...DEF.tiers];
+const asset=id=>db.assets.find(a=>a.id===id&&a.state==='Published');
+const ph=(ratio,label='Placeholder photo: replace before launch')=>`<div class="frame ${ratio} ph">${label}</div>`;
+function picture(m,ratio){
+  const src=m.data||m.url,small=m.small||m.urlSmall;
+  return `<div class="frame ${ratio}"><picture>${m.urlAvif?`<source type="image/avif" srcset="${esc(m.urlAvif)}">`:''}<img src="${esc(src)}"${small?` srcset="${esc(small)} 800w, ${esc(src)} 1600w" sizes="(max-width: 760px) 100vw, 1000px"`:''} alt="${esc(m.alt)}" style="object-position:${FOCAL[m.focal]||FOCAL.Center}" loading="lazy"></picture></div>`;
+}
+const photos=type=>db.assets.filter(a=>a.type===type&&a.state==='Published'&&(a.data||a.url));
+window.caseMedia=title=>{const a=photos('Case study photo').find(x=>x.slot===title);return `<div style="margin-bottom:12px">${a?picture(a,'r43'):ph('r43','Placeholder photo (demo case)')}</div>`};
+const NODES=[['Users and branches','Edge gateway','Containers','Database'],['Sales channels','API and webhooks','ERP core','Accounting, payments'],['Permitted documents','Retrieval (RAG)','Copilot draft','Human approval'],['SSO and IAM','Business systems','Immutable backups','Restore tests']];
+const FOOT=['Observability across every layer','Inventory updates flow both ways','Every step is written to an audit trail','Hardware: serial → warranty → RMA'];
+function diagram(v){
+  const box=(x,y,t)=>`<rect x="${x}" y="${y}" width="132" height="46" rx="6" style="fill:var(--surface);stroke:var(--brand);stroke-width:1.5"/><text x="${x+66}" y="${y+27}" text-anchor="middle">${t}</text>`,n=NODES[v];
+  return `<svg class="diagram" viewBox="0 0 320 180" role="img" aria-label="${VIEWS[v]}: ${n.join(', then ')}. ${FOOT[v]}." style="font:600 11px var(--body);fill:var(--ink)">${box(10,16,n[0])}${box(178,16,n[1])}${box(178,98,n[2])}${box(10,98,n[3])}<path d="M144 39h30m-6-5l6 5-6 5M244 64v30m-5-6l5 6 5-6M176 121h-30m6-5l-6 5 6 5" style="fill:none;stroke:var(--ink);stroke-width:1.5"/><text x="160" y="168" text-anchor="middle">${FOOT[v]}</text></svg>`;
+}
+let tv=0;
+function showcase(){
+  tabs($('ttabs'),VIEWS,tv,i=>{tv=i;showcase()});
+  const mine=a=>a.state==='Published'&&a.slot===VIEWS[tv];
+  const custom=db.assets.filter(a=>mine(a)&&a.type==='Architecture diagram'&&(a.data||a.url)),demos=db.assets.filter(a=>mine(a)&&a.type==='Demo link'&&a.url);
+  $('tbody').innerHTML=`<div class="techgrid"><div class="card">${custom.length?custom.map(a=>picture(a,'r169')).join(''):diagram(tv)}</div><div>${db.tech.filter(t=>t.view===tv&&t.state==='Published').map(t=>`<div class="card" style="margin-bottom:10px;padding:14px 18px"><h3 style="margin:0">${esc(t.name)} <span class="tag">v${t.version}</span></h3><p style="margin:4px 0 0">${esc(t.note)}</p></div>`).join('')||'<p class="card">Nothing published in this view yet.</p>'}<div class="row">${demos.map(a=>`<a class="btn alt" href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.name)}</a>`).join('')}</div></div></div>`;
+}
+function founder(){
+  const f=db.founder,real=f.data||f.url,r=f.ratio==='1:1'?'r11':'r45';
+  const links=f.links.split('\n').map(x=>x.trim()).filter(safeUrl),creds=f.credentials.split('\n').filter(x=>x.trim());
+  $('fcard').innerHTML=`<div class="founder"><div>${real?picture(f,r):ph(r,'Founder portrait')+'<p class="demo" style="margin-top:10px">Placeholder photo: replace before launch</p>'}</div><div><h3 style="font-size:1.6rem">${esc(f.name)}</h3><p class="lead">${esc(f.title)}</p><p>${esc(f.bio)}</p><div class="row">${f.focus.split(',').filter(x=>x.trim()).map(x=>`<span class="tag">${esc(x.trim())}</span>`).join('')}</div>${creds.length?`<h4 style="margin-top:18px">Credentials</h4><ul>${creds.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}${links.length?`<div class="row" style="margin-top:14px">${links.map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\/(www\.)?/i,''))}</a>`).join('')}</div>`:''}</div></div>`;
+}
+function renderPublic(){
+  const office=photos('Office / hero photo').at(-1);
+  $('office').innerHTML=office?picture(office,'r169'):ph('r169','Placeholder office photo: replace before launch');
+  showcase();founder();cases();
+  const c=db.published,h=$$('.hero h1'),l=$$('.hero .lead'),isAm=document.getElementById('lang').textContent==='EN';
+  h.dataset.en=c.h1;h.dataset.am=c.h1am||c.h1;l.dataset.en=c.lead;
+  h.textContent=isAm?h.dataset.am:c.h1;if(!isAm)l.textContent=c.lead;
+  all('.pillars span').forEach((x,i)=>x.textContent=c.pillars[i]);
+  heads.forEach((x,i)=>x.textContent=c.tiers[i]);
+  S.tier=c.tiers[Math.max(shownTiers.indexOf(S.tier),0)];shownTiers=[...c.tiers];TIERS.splice(0,3,...c.tiers);configurator();
+  $('contacts').innerHTML=[c.email&&`<a href="mailto:${esc(c.email)}">${esc(c.email)}</a>`,c.phone&&`<a href="tel:${esc(c.phone)}">${esc(c.phone)}</a>`,c.whatsapp&&`<a href="https://wa.me/${c.whatsapp}" target="_blank" rel="noopener">WhatsApp +${c.whatsapp}</a>`,c.telegram&&`<a href="https://t.me/${c.telegram}" target="_blank" rel="noopener">Telegram @${c.telegram}</a>`,c.address&&esc(c.address)].filter(Boolean).map(x=>`<span class="card">${x}</span>`).join('');
+  all('#faq details').forEach(x=>x.remove());
+  $$('#faq .wrap').insertAdjacentHTML('beforeend',c.faq.map(f=>`<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join(''));
+
+  const E=db.engagements,cl=E.filter(e=>e.status===DONE&&e.isClientPublished&&canClient(e)),qs=E.filter(e=>e.status===DONE&&e.testimonial.isPublished&&canQuote(e));
+  const n=E.filter(delivered).length;
+  $('proof').hidden=!E.length;
+  $('counter').textContent=`Engagements: ${n} delivered, ${E.length-n} in flight${E.some(e=>e.id.startsWith('demo'))?' (includes demo records)':''}`;
+  $('clients').innerHTML=cl.map(e=>{const nda=e.testimonial.permission==='NDA',logo=!nda&&asset(e.logoId);
+    return `<article class="card">${logo&&(logo.data||logo.url)?`<img class="thumb" src="${esc(logo.data||logo.url)}" alt="${esc(logo.alt)}">`:''}<h3>${esc(nda?`${e.id.startsWith('demo')?'[DEMO] ':''}Confidential ${e.industry||'business'} client`:e.client)}</h3><p>${esc(e.kind)} · delivered ${esc(e.completionDate)}</p></article>`}).join('');
+  $('quotes').innerHTML=qs.map(e=>{const t=e.testimonial,nda=t.permission==='NDA';
+    return `<figure class="card" style="margin:0"><blockquote style="margin:0 0 10px">“${esc(t.quote)}”</blockquote><figcaption>${nda?`${esc(t.role||'Client representative')}, ${esc(e.industry||'business')} organisation (identity withheld under NDA)`:`${esc(t.author)}, ${esc(t.role)}, ${esc(t.company)}`}<br><span class="tag">Client approved</span></figcaption></figure>`}).join('');
+
+  const pub=db.assets.filter(a=>a.state==='Published');
+  const slot=(id,after,html)=>{let el=$(id);if(!el){el=document.createElement('div');el.id=id;el.className='row';el.style.margin='14px 0';after.after(el)}el.innerHTML=html};
+  const media=a=>`<figure class="card" style="margin:0;width:min(360px,100%)">${picture(a,a.type==='Hardware photo'?'r43':'r169')}<figcaption>${esc(a.name)}</figcaption></figure>`;
+  const link=a=>`<a class="btn alt" href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.name)}</a>`;
+  slot('presets',$('tabs'),pub.filter(a=>a.type==='Configurator preset').map(a=>`<button type="button" class="chip" data-preset="${a.id}">Preset: ${esc(a.name)}</button>`).join(''));
+  slot('diagrams',$('archInfo'),pub.filter(a=>a.type==='Architecture diagram'&&!a.slot&&(a.data||a.url)).map(media).join(''));
+  slot('resources',$$('#rfq .lead'),pub.filter(a=>a.type==='Hardware photo'&&(a.data||a.url)).map(media).join('')+pub.filter(a=>a.type==='Spec sheet link'&&a.url).map(link).join(''));
+  slot('demos',$$('#cases .demo'),pub.filter(a=>a.type==='Demo link'&&!a.slot&&a.url).map(link).join(''));
+  all('[data-preset]').forEach(b=>b.onclick=()=>{const p=parsePreset(asset(b.dataset.preset).preset);if(p){Object.assign(S,p);configurator()}});
+}
+function parsePreset(t){
+  try{const p=JSON.parse(t),o={},sub=(k,list)=>{if(Array.isArray(p[k]))o[k]=p[k].filter(x=>list.includes(x))};
+    if([0,1,2,3].includes(p.tab))o.tab=p.tab;if(WEB[p.web])o.web=p.web;sub('extras',EXTRAS);sub('mods',MODS);sub('ai',AI);sub('guards',GUARDS);
+    if(TIERS.includes(p.tier))o.tier=p.tier;for(const k of['seats','assets'])if(p[k]>=1&&p[k]<=5000)o[k]=Math.round(p[k]);
+    return Object.keys(o).length?o:null}catch(x){return null}
+}
+
+/* ---- Admin views ---- */
+const field=(id,label,val,extra='')=>`<label>${label}<input id="${id}" value="${esc(val)}" ${extra}></label>`;
+const area=(id,label,val)=>`<label>${label}<textarea id="${id}" rows="2">${esc(val)}</textarea></label>`;
+const select=(id,label,list,cur)=>`<label>${label}<select id="${id}">${list.map(([v,t])=>`<option value="${esc(v)}"${v===cur?' selected':''}>${esc(t)}</option>`).join('')}</select></label>`;
+const same=l=>l.map(x=>[x,x]);
+const val=id=>$(id).value.trim();
+let tab=0,editE=null,editA=null;
+function admin(){
+  tabs($('atabs'),['Work and proof','Page content','Founder','Media and artifacts','Log and backup'],tab,i=>{tab=i;editE=editA=null;say('');admin()});
+  [work,content,founderEd,assets,backup][tab]();
+}
+
+function work(){
+  const b=$('abody');
+  if(!editE){
+    b.innerHTML=`<button type="button" class="btn" id="newE">Log new engagement</button><div class="grid" style="margin-top:14px">${db.engagements.map(e=>{
+      const ok=canClient(e),q=canQuote(e),t=e.testimonial;
+      const why=e.status!==DONE?'Locked: status must be Completed (Delivered).':!delivered(e)?'Locked: add a completion date that is not in the future.':!ok?'Locked: record the sign-off reference and mark it verified.':'';
+      const qwhy=why||(approval(t)!=='Approved'?'Locked: record the client’s approval.':leaks(e)?'Locked: the NDA text names the client.':!q?'Locked: add the quote and author.':'');
+      return `<article class="card"><h3>${esc(e.client)}</h3><p>${esc(e.title)}<br><span class="tag">${e.status}</span></p>
+      <button type="button" class="btn" data-promote="${e.id}"${ok?'':' disabled'}>${e.isClientPublished?'Unpublish client':'Promote to Client'}</button>${why?`<p class="wait">${why}</p>`:''}
+      <div class="row" style="margin-top:10px"><button type="button" class="chip" data-quote="${e.id}"${q?'':' disabled'}>${t.isPublished?'Unpublish testimony':'Publish testimony'}</button><button type="button" class="chip" data-edit="${e.id}">${t.quote?'Edit record and testimony':'Edit / Add testimony'}</button></div>${qwhy&&!why?`<p class="wait">${qwhy}</p>`:''}</article>`}).join('')}</div>`;
+    $('newE').onclick=()=>{editE={id:uid('e'),client:'',title:'',kind:'Project',industry:'',status:STATUS[0],completionDate:'',evidence:'',verified:false,logoId:'',isClientPublished:false,testimonial:blankQ()};say('');work()};
+    all('[data-edit]').forEach(x=>x.onclick=()=>{editE=clone(db.engagements.find(e=>e.id===x.dataset.edit));say('');work()});
+    all('[data-promote]').forEach(x=>x.onclick=()=>{const e=db.engagements.find(e=>e.id===x.dataset.promote);if(!canClient(e))return;commit(`${e.isClientPublished?'Unpublished':'Published'} client ${e.client}`,()=>db.engagements.find(y=>y.id===e.id).isClientPublished=!e.isClientPublished);work()});
+    all('[data-quote]').forEach(x=>x.onclick=()=>{const e=db.engagements.find(e=>e.id===x.dataset.quote);if(!canQuote(e))return;commit(`${e.testimonial.isPublished?'Unpublished':'Published'} testimony for ${e.client}`,()=>db.engagements.find(y=>y.id===e.id).testimonial.isPublished=!e.testimonial.isPublished);work()});
+    return;
+  }
+  const e=editE,t=e.testimonial,exists=db.engagements.some(x=>x.id===e.id);
+  b.innerHTML=`<form id="ef" novalidate><h3>${exists?'Update':'New'} engagement</h3><div class="two">
+  ${field('e-client','Client organisation *',e.client)}${field('e-title','Engagement title *',e.title)}${select('e-kind','Type',same(['Project','Hardware import']),e.kind)}${field('e-ind','Industry',e.industry)}
+  ${select('e-status','Status',same(STATUS),e.status)}${field('e-date','Completion or handover date',e.completionDate,`type="date" max="${today()}"`)}${field('e-ev','Sign-off or handover reference',e.evidence)}
+  ${select('e-logo','Logo (published logo assets)',[['','No logo'],...db.assets.filter(a=>a.type==='Logo'&&a.state==='Published').map(a=>[a.id,a.name])],e.logoId)}</div>
+  <label class="check"><input type="checkbox" id="e-ver"${e.verified?' checked':''}>I have verified the delivery against that reference</label>
+  <h3>Testimony</h3>${e.status!==DONE?'<p class="wait">Save the engagement as Completed (Delivered) to add a testimony.</p>':''}
+  <fieldset id="qf" style="margin:0"><div class="two">${area('q-quote','Quote (client’s own words)',t.quote)}${field('q-author','Author name',t.author)}${field('q-role','Author role',t.role)}${field('q-co','Author company',t.company)}
+  ${select('q-perm','Permission',Object.entries(PERMS),t.permission)}${field('q-by','Approval record (who, how)',t.approvedBy)}${field('q-on','Approval date',t.approvedOn,`type="date" max="${today()}"`)}</div>
+  <p class="lead">NDA-Anon hides the client name, logo and author. Changing an approved quote or author returns it to Pending.</p></fieldset>
+  <p class="err" id="ferr" role="alert"></p><div class="row"><button class="btn">Save engagement</button><button type="button" class="btn alt" id="cancel">Back to list</button></div></form>`;
+  const gate=()=>{$('qf').disabled=val('e-status')!==DONE};gate();$('e-status').onchange=gate;
+  $('cancel').onclick=()=>{editE=null;work()};
+  $('ef').onsubmit=ev=>{ev.preventDefault();
+    const n={...e,client:val('e-client'),title:val('e-title'),kind:val('e-kind'),industry:val('e-ind'),status:val('e-status'),completionDate:val('e-date'),evidence:val('e-ev'),verified:$('e-ver').checked,logoId:val('e-logo'),
+      testimonial:{...t,quote:val('q-quote'),author:val('q-author'),role:val('q-role'),company:val('q-co'),permission:val('q-perm'),approvedBy:val('q-by'),approvedOn:val('q-on')}};
+    const q=n.testimonial,errs=[];
+    if(!n.client)errs.push('Enter the client organisation.');if(!n.title)errs.push('Enter an engagement title.');
+    if(n.completionDate>today())errs.push('The completion date cannot be in the future.');
+    if(n.status===DONE&&!n.completionDate)errs.push('A completed engagement needs a completion date.');
+    if(n.verified&&!n.evidence)errs.push('Add the sign-off reference before marking it verified.');
+    const changed=['quote','author','role','company'].some(k=>q[k]!==t[k]);
+    let reset=false;
+    if(changed&&approval(t)==='Approved'&&q.approvedBy===t.approvedBy&&q.approvedOn===t.approvedOn){Object.assign(q,{permission:'Pending',approvedBy:'',approvedOn:'',isPublished:false});reset=true}
+    if(q.permission!=='Pending'&&(!q.approvedBy||!q.approvedOn||!q.quote||!q.author))errs.push('Approval needs a quote, author, approval record and date.');
+    if(q.permission!=='Pending'&&q.approvedOn&&q.approvedOn<n.completionDate)errs.push('Approval cannot be dated before completion.');
+    if(leaks(n))errs.push('NDA text must not contain the client name.');
+    if(errs.length){$('ferr').textContent=errs.join(' ');return}
+    if(commit(`${exists?'Updated':'Logged'} engagement ${n.client} (${n.status})`,()=>{const i=db.engagements.findIndex(x=>x.id===n.id);i<0?db.engagements.push(n):db.engagements[i]=n})){editE=null;if(reset)say('Saved. The testimony changed, so it needs client approval again.');work()}
+  };
+}
+
+function content(){
+  const d=db.draft,keys=['email','phone','whatsapp','telegram','address'],dirty=JSON.stringify(d)!==JSON.stringify(db.published);
+  $('abody').innerHTML=`<p class="status ${dirty?'wait':'ok'}" id="state">${dirty?'Draft has unpublished changes':'Draft matches the published page'}</p><form id="cf">
+  ${area('c-h1','Hero headline',d.h1)}${area('c-h1am','Hero headline (Amharic)',d.h1am)}${area('c-lead','Hero introduction',d.lead)}
+  <div class="two">${['Advise','Build','Run','Equip'].map((n,i)=>area('c-p'+i,n+' copy',d.pillars[i])).join('')}${d.tiers.map((v,i)=>field('c-t'+i,`SLA tier ${i+1} label`,v,'maxlength="30" required')).join('')}
+  ${field('c-email','Email',d.email,'type="email"')}${field('c-phone','Phone',d.phone)}${field('c-whatsapp','WhatsApp number with country code',d.whatsapp,'inputmode="numeric"')}${field('c-telegram','Telegram username',d.telegram)}${field('c-address','Address',d.address)}</div>
+  <h3>FAQ</h3>${d.faq.map((f,i)=>`<div class="two card">${field('c-q'+i,'Question',f.q)}${area('c-a'+i,'Answer',f.a)}<button type="button" class="chip" data-del="${i}">Remove question</button></div>`).join('')}
+  <button type="button" class="btn alt" id="addq">Add question</button>
+  <h3>Live preview</h3><div class="card" id="pv"></div>
+  <p class="err" id="ferr" role="alert"></p><div class="row"><button class="btn">Publish to page</button><button type="button" class="btn alt" id="save">Save draft</button><button type="button" class="chip" id="discard">Discard draft</button><button type="button" class="chip" id="reset">Reset draft to defaults</button></div></form>`;
+  const read=()=>({h1:val('c-h1'),h1am:val('c-h1am'),lead:val('c-lead'),pillars:[0,1,2,3].map(i=>val('c-p'+i)),tiers:[0,1,2].map(i=>val('c-t'+i).replace(/[<>"'&]/g,'')),...Object.fromEntries(keys.map(k=>[k,val('c-'+k)])),faq:db.draft.faq.map((_,i)=>({q:val('c-q'+i),a:val('c-a'+i)}))});
+  const pv=()=>{const c=read();$('pv').innerHTML=`<h3>${esc(c.h1)}</h3><p>${esc(c.lead)}</p><ul>${c.pillars.map((p,i)=>`<li><b>${['Advise','Build','Run','Equip'][i]}:</b> ${esc(p)}</li>`).join('')}</ul><p>Tiers: ${esc(c.tiers.join(' · '))}</p><p>${esc(keys.map(k=>c[k]).filter(Boolean).join(' · '))||'No contact details yet'}</p>${c.faq.map(f=>`<p><b>${esc(f.q)}</b><br>${esc(f.a)}</p>`).join('')}`};pv();
+  $('cf').oninput=()=>{pv();$('state').textContent='Unsaved edits';$('state').className='status wait'};
+  const keep=(label,fn)=>{if(commit(label,fn))content()};
+  $('save').onclick=()=>keep('Saved content draft',()=>db.draft=read());
+  $('addq').onclick=()=>keep('Added FAQ item to draft',()=>{db.draft=read();db.draft.faq.push({q:'',a:''})});
+  all('[data-del]').forEach(x=>x.onclick=()=>keep('Removed FAQ item from draft',()=>{db.draft=read();db.draft.faq.splice(+x.dataset.del,1)}));
+  $('discard').onclick=()=>keep('Discarded content draft',()=>db.draft=clone(db.published));
+  $('reset').onclick=()=>keep('Reset content draft to defaults',()=>db.draft=clone(DEF));
+  $('cf').onsubmit=e=>{e.preventDefault();const c=read();
+    const bad=!c.h1?'Enter a hero headline.':new Set(c.tiers).size<3?'Tier labels must all be different.':c.faq.some(f=>!f.q||!f.a)?'Every FAQ item needs a question and an answer.':c.whatsapp&&!/^\+?[\d ]{8,18}$/.test(c.whatsapp)?'Enter the WhatsApp number as digits with country code.':'';
+    if(bad){$('ferr').textContent=bad;return}
+    keep('Published page content',()=>{db.draft=c;db.published=clone(c);db=clean(db)});
+  };
+}
+
+const RULES={'Office / hero photo':{w:1200,h:675,min:1.3,max:2.2,t:'at least 1200×675, landscape, shown at 16:9'},'Case study photo':{w:800,h:600,min:1,max:2,t:'at least 800×600, shown at 4:3'},'Founder portrait':{w:600,h:600,min:.6,max:1.34,t:'at least 600×600, square or portrait'},'Small variant':{w:400,h:200,min:.5,max:3,t:'at least 400×200'},'Logo':{w:64,h:64,min:.8,max:5,t:'at least 64px, ratio 0.8:1 to 5:1'},'Hardware photo':{w:600,h:400,min:.9,max:2,t:'at least 600×400, ratio 0.9:1 to 2:1'},'Architecture diagram':{w:600,h:300,min:1,max:3,t:'at least 600×300, ratio 1:1 to 3:1'}};
+const readImage=(file,type)=>new Promise((ok,no)=>{
+  if(!/^image\/(png|jpeg|webp|avif|svg\+xml)$/.test(file.type))return no('Use a WebP, AVIF, PNG, JPEG or SVG image.');
+  if(file.size>300*1024)return no('The file is over 300 KB. Compress it and try again.');
+  const r=new FileReader();r.onerror=()=>no('The file could not be read.');
+  r.onload=()=>{const i=new Image();i.onerror=()=>no('The image is damaged or unsupported.');
+    i.onload=()=>{const R=RULES[type],w=i.width,h=i.height,x=w/h;
+      w<R.w||h<R.h||x<R.min||x>R.max?no(`${type} needs ${R.t}. This one is ${w}×${h}.`):ok({data:r.result,size:`${w}×${h}, ${Math.ceil(file.size/1024)} KB`})};i.src=r.result};
+  r.readAsDataURL(file)});
+function assets(){
+  const b=$('abody');
+  if(!editA){
+    b.innerHTML=`<button type="button" class="btn" id="newA">Register asset</button><div class="grid" style="margin-top:14px">${db.assets.map(a=>`<article class="card">${a.data||(IMG.includes(a.type)&&a.url)?`<img class="thumb" src="${esc(a.data||a.url)}" alt="${esc(a.alt)}">`:''}<h3>${esc(a.name)}</h3><p>${a.type} · v${a.version} · ${a.state}<br>${esc(a.tags)} ${esc(a.size)}</p>${a.history.length?`<p class="lead">${a.history.map(esc).join('<br>')}</p>`:''}<div class="row"><button type="button" class="chip" data-ea="${a.id}">Edit or swap</button><button type="button" class="chip" data-pa="${a.id}">${a.state==='Published'?'Unpublish':'Publish'}</button><button type="button" class="chip" data-aa="${a.id}">${a.state==='Archived'?'Restore':'Archive'}</button></div></article>`).join('')||'<p>No assets yet. Register a logo, photo, diagram, link or preset.</p>'}</div>`;
+    $('newA').onclick=()=>{editA={id:uid('a'),name:'',type:'Logo',tags:'',alt:'',version:1,state:'Draft',url:'',data:'',size:'',preset:'',small:'',urlSmall:'',urlAvif:'',focal:'Center',slot:'',history:[]};assets()};
+    all('[data-ea]').forEach(x=>x.onclick=()=>{editA=clone(db.assets.find(a=>a.id===x.dataset.ea));say('');assets()});
+    const move=(sel,attr,next)=>all(sel).forEach(x=>x.onclick=()=>{const a=db.assets.find(a=>a.id===x.dataset[attr]),s=next(a.state);commit(`${a.name}: ${a.state} to ${s}`,()=>db.assets.find(y=>y.id===a.id).state=s);assets()});
+    move('[data-pa]','pa',s=>s==='Published'?'Draft':'Published');move('[data-aa]','aa',s=>s==='Archived'?'Draft':'Archived');
+    techEd();return;
+  }
+  const a=editA,exists=db.assets.some(x=>x.id===a.id);
+  const slots=t=>[['','None / general area'],...(t==='Case study photo'?same(CASES.map(c=>c[2])):['Architecture diagram','Demo link'].includes(t)?same(VIEWS):[])];
+  b.innerHTML=`<form id="af" novalidate><h3>${exists?'Edit':'Register'} asset</h3><div class="two">${field('a-name','Name *',a.name)}${select('a-type','Type',same(ATYPES),a.type)}${field('a-tags','Tags',a.tags)}${field('a-ver','Version',a.version,'type="number" min="1"')}</div>
+  <div id="af-img"><label>Image file (300 KB maximum)<input type="file" id="a-file" accept="image/webp,image/avif,image/png,image/jpeg,image/svg+xml"></label><p class="lead" id="rule"></p><label>Small variant for phones (optional, about 800px wide)<input type="file" id="a-small" accept="image/webp,image/avif,image/png,image/jpeg"></label><div class="two">${field('a-iurl','Or image URL (https://…)',a.url,'type="url"')}${field('a-usmall','Small image URL',a.urlSmall||'','type="url"')}${field('a-uavif','AVIF image URL',a.urlAvif||'','type="url"')}${select('a-focal','Crop focal point',same(Object.keys(FOCAL)),a.focal||'Center')}</div>${field('a-alt','Alt text (describe the image) *',a.alt)}<label class="check"><input type="checkbox" id="a-rights">We have the right to use this image and it has no watermark</label><p class="lead">Suggested file name: <code id="fname"></code></p></div>
+  <div id="af-slot"><label>Show in<select id="a-slot"></select></label></div>
+  <div id="af-url">${field('a-url','Link (https://…)',a.url,'type="url"')}</div><div id="af-pre">${area('a-preset','Preset JSON, for example {"tab":1,"mods":["Finance","Inventory"],"seats":40}',a.preset)}</div>
+  <p class="err" id="ferr" role="alert"></p><div class="row"><button class="btn">Save asset</button><button type="button" class="btn alt" id="cancel">Back to list</button></div></form>`;
+  const show=()=>{const t=val('a-type'),i=IMG.includes(t);$('af-img').hidden=!i;$('af-url').hidden=!t.endsWith('link');$('af-pre').hidden=t!=='Configurator preset';$('rule').textContent=i?'Needs '+RULES[t].t+'. Maximum 300 KB. WebP or AVIF preferred.':'';
+    const list=slots(t);$('af-slot').hidden=list.length<2;$('a-slot').innerHTML=list.map(([v,n])=>`<option value="${esc(v)}"${v===a.slot?' selected':''}>${esc(n)}</option>`).join('');name()};
+  const name=()=>{const t=val('a-type'),ratio={'Office / hero photo':'16x9','Case study photo':'4x3','Hardware photo':'4x3','Architecture diagram':'16x9'}[t]||'free';$('fname').textContent=`dudu-${t.split(' ')[0].toLowerCase()}-${val('a-name').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'subject'}-${ratio}-v${val('a-ver')||1}.webp`};
+  show();$('a-type').onchange=show;$('a-name').oninput=$('a-ver').oninput=name;
+  $('cancel').onclick=()=>{editA=null;assets()};
+  $('af').onsubmit=async ev=>{ev.preventDefault();
+    const n={...a,name:val('a-name'),type:val('a-type'),tags:val('a-tags'),alt:val('a-alt'),version:Math.max(+val('a-ver')||1,1),url:val('a-url'),preset:val('a-preset'),slot:val('a-slot'),focal:val('a-focal'),urlSmall:val('a-usmall'),urlAvif:val('a-uavif')},file=$('a-file').files[0],small=$('a-small').files[0],iurl=val('a-iurl');
+    try{
+      if(!n.name)throw'Enter a name.';
+      if(IMG.includes(n.type)){
+        if(!n.alt)throw'Add alt text so screen readers can describe the image.';
+        if([iurl,n.urlSmall,n.urlAvif].some(u=>u&&!safeUrl(u)))throw'Image links must start with https:// or http://.';
+        if(!$('a-rights').checked)throw'Confirm the usage rights and that there is no watermark.';
+        if(file)Object.assign(n,await readImage(file,n.type),{url:''});
+        else if(iurl&&iurl!==a.url)Object.assign(n,{url:iurl,data:'',size:'linked image, size not checked'});
+        else if(n.type!==a.type||(!n.data&&!iurl))throw'Choose an image file or enter an image URL.';
+        else n.url=iurl;
+        if(small)n.small=(await readImage(small,'Small variant')).data;else if(file)n.small='';
+        n.preset='';
+      }else{n.data=n.size=n.small=n.urlSmall=n.urlAvif='';
+        if(n.type.endsWith('link')&&!safeUrl(n.url))throw'Enter a link that starts with https:// or http://.';
+        if(n.type==='Configurator preset'&&!parsePreset(n.preset))throw'The preset is not valid JSON with recognised settings.';
+      }
+      if(exists&&(n.data!==a.data||n.small!==a.small||n.url!==a.url||n.preset!==a.preset)){if(n.version<=a.version)n.version=a.version+1;n.history=[`v${a.version} replaced ${today()} by ${user}`,...a.history].slice(0,10)}
+    }catch(x){$('ferr').textContent=x;return}
+    if(commit(`${exists?'Updated':'Registered'} asset ${n.name} v${n.version}`,()=>{const i=db.assets.findIndex(x=>x.id===n.id);i<0?db.assets.push(n):db.assets[i]=n})){editA=null;assets()}
+  };
+}
+
+let editT=null;
+function techEd(){
+  let el=$('teched');if(!el){el=document.createElement('div');el.id='teched';$('abody').append(el)}
+  const t=editT;
+  el.innerHTML=`<h3 style="margin-top:28px">Technology stack items</h3>${t?`<form id="tf" class="card" novalidate><div class="two">${field('t-name','Name *',t.name,'maxlength="60"')}${select('t-view','View',VIEWS.map((v,i)=>[String(i),v]),String(t.view))}</div>${area('t-note','Short description *',t.note)}<p class="err" id="terr" role="alert"></p><div class="row"><button class="btn">Save item</button><button type="button" class="btn alt" id="tcancel">Cancel</button></div></form>`:'<button type="button" class="btn" id="newT">Add stack item</button>'}<div class="grid" style="margin-top:14px">${db.tech.map(x=>`<article class="card"><h3>${esc(x.name)}</h3><p>${VIEWS[x.view]} · v${x.version} · ${x.state}</p><div class="row"><button type="button" class="chip" data-et="${x.id}">Edit</button><button type="button" class="chip" data-pt="${x.id}">${x.state==='Published'?'Unpublish':'Publish'}</button><button type="button" class="chip" data-at="${x.id}">${x.state==='Archived'?'Restore':'Archive'}</button></div></article>`).join('')}</div>`;
+  if(!t)$('newT').onclick=()=>{editT={id:uid('t'),view:0,name:'',note:'',version:1,state:'Draft'};techEd()};
+  else{$('tcancel').onclick=()=>{editT=null;techEd()};
+    $('tf').onsubmit=e=>{e.preventDefault();const n={...t,name:val('t-name'),note:val('t-note'),view:+val('t-view')};
+      if(!n.name||!n.note){$('terr').textContent='Enter a name and a description.';return}
+      const i=db.tech.findIndex(x=>x.id===n.id);if(i>=0)n.version++;
+      if(commit(`Saved stack item ${n.name} v${n.version}`,()=>i<0?db.tech.push(n):db.tech[i]=n)){editT=null;techEd()}}}
+  all('[data-et]').forEach(b=>b.onclick=()=>{editT=clone(db.tech.find(x=>x.id===b.dataset.et));techEd();$('t-name').focus()});
+  const move=(sel,key,next)=>all(sel).forEach(b=>b.onclick=()=>{const x=db.tech.find(y=>y.id===b.dataset[key]),to=next(x.state);commit(`${x.name}: ${x.state} to ${to}`,()=>db.tech.find(y=>y.id===x.id).state=to);techEd()});
+  move('[data-pt]','pt',s=>s==='Published'?'Draft':'Published');move('[data-at]','at',s=>s==='Archived'?'Draft':'Archived');
+}
+
+function founderEd(){
+  const f=db.founder;
+  $('abody').innerHTML=`<p class="lead">The founder profile does not depend on completed work. Saving publishes it in this browser.</p><form id="ff" novalidate><div class="two">${field('f-name','Name *',f.name,'maxlength="80"')}${field('f-title','Title *',f.title,'maxlength="80"')}</div>${area('f-bio','Bio *',f.bio)}${field('f-focus','Focus areas, separated by commas',f.focus)}${area('f-creds','Credentials, one per line',f.credentials)}${area('f-links','Links, one https:// address per line',f.links)}
+  <div class="two"><label>Portrait file (300 KB maximum)<input type="file" id="f-file" accept="image/webp,image/avif,image/png,image/jpeg"></label>${field('f-url','Or portrait URL',f.url,'type="url"')}${select('f-ratio','Frame',same(['4:5','1:1']),f.ratio)}${select('f-focal','Crop focal point',same(Object.keys(FOCAL)),f.focal)}</div>${field('f-alt','Portrait alt text',f.alt)}<label class="check"><input type="checkbox" id="f-rights">We have the right to use this portrait and it has no watermark</label>
+  <p class="err" id="ferr" role="alert"></p><div class="row"><button class="btn">Save and publish profile</button><button type="button" class="chip" id="f-nophoto">Remove portrait</button><button type="button" class="chip" id="f-reset">Reset to default</button></div></form>`;
+  const done=(label,next)=>{if(commit(label,()=>db.founder=next))founderEd()};
+  $('f-reset').onclick=()=>done('Reset founder profile',clone(FOUNDER));
+  $('f-nophoto').onclick=()=>done('Removed founder portrait',{...f,data:'',url:'',alt:''});
+  $('ff').onsubmit=async e=>{e.preventDefault();
+    const n={...f,name:val('f-name'),title:val('f-title'),bio:val('f-bio'),focus:val('f-focus'),credentials:val('f-creds'),links:val('f-links'),url:val('f-url'),ratio:val('f-ratio'),focal:val('f-focal'),alt:val('f-alt')},file=$('f-file').files[0];
+    try{
+      if(!n.name||!n.title||!n.bio)throw'Enter a name, title and bio.';
+      if(n.links.split('\n').some(x=>x.trim()&&!safeUrl(x.trim())))throw'Every link must start with https:// or http://.';
+      if(n.url&&!safeUrl(n.url))throw'The portrait link must start with https:// or http://.';
+      const newUrl=n.url&&n.url!==f.url;
+      if(file||newUrl){if(!$('f-rights').checked)throw'Confirm the usage rights and that there is no watermark.'}
+      if(file){n.data=(await readImage(file,'Founder portrait')).data;n.url=''}else if(newUrl)n.data='';
+      if((n.data||n.url)&&!n.alt)throw'Add alt text for the portrait.';
+    }catch(x){$('ferr').textContent=x;return}
+    done('Published founder profile',n);
+  };
+}
+
+function backup(){
+  const framed=window.self!==window.top;
+  $('abody').innerHTML=`<h3>Export</h3><div class="row"><button type="button" class="btn" id="exp">Show backup JSON</button><button type="button" class="chip" id="copy">Copy</button>${framed?'':'<button type="button" class="chip" id="dl">Download file</button>'}</div>
+  <h3>Import</h3><p>Importing replaces all CMS data. Publishing rules are checked again. A backup is not proof of client approval.</p><form id="imp"><label>Backup file<input type="file" id="ifile" accept=".json,application/json"></label><label>Backup JSON<textarea id="json" rows="6"></textarea></label><p class="err" id="ferr" role="alert"></p><button class="btn alt">Import and replace</button></form>
+  <h3>Activity log</h3>${db.log.length?table(['When','Who','What'],db.log.map(l=>[esc(new Date(l.at).toLocaleString('en-GB')),esc(l.who),esc(l.what)])):'<p>No changes yet.</p>'}`;
+  const text=()=>JSON.stringify(db,null,2);
+  $('exp').onclick=()=>$('json').value=text();
+  $('copy').onclick=()=>{$('json').value=text();const no=()=>{$('json').select();say('Text selected. Copy it manually.')};try{navigator.clipboard.writeText(text()).then(()=>say('Backup copied.'),no)}catch(x){no()}};
+  if(!framed)$('dl').onclick=()=>{const l=document.createElement('a');l.href=URL.createObjectURL(new Blob([text()],{type:'application/json'}));l.download=`dudu-cms-${today()}.json`;l.click()};
+  $('ifile').onchange=async e=>{const f=e.target.files[0];if(f)$('json').value=await f.text()};
+  let armed='';
+  $('imp').onsubmit=e=>{e.preventDefault();let n;
+    try{n=clean(JSON.parse($('json').value))}catch(x){$('ferr').textContent='Import failed. '+(x instanceof SyntaxError?'The text is not valid JSON.':x.message);return}
+    if(armed!==$('json').value){armed=$('json').value;$('ferr').textContent=`This will replace your data with ${n.engagements.length} engagements and ${n.assets.length} assets. Press the button again to confirm.`;return}
+    if(commit('Imported a backup',()=>{const log=db.log;db=n;db.log=log}))backup();
+  };
+}
+
+/* ---- Gate ---- */
+const open=()=>{if(!$('admin').open)$('admin').showModal()};
+$('adminOpen').onclick=open;$('aclose').onclick=()=>$('admin').close();
+$('gate').onsubmit=e=>{e.preventDefault();
+  if($('pin').value!=='2468'||!val('who')){$('gerr').textContent='Enter your name and the demo PIN 2468.';return}
+  user=val('who');$('pin').value=$('gerr').textContent='';$('gate').hidden=true;$('app').hidden=$('signout').hidden=false;admin();
+};
+$('signout').onclick=()=>{user='';editE=editA=null;say('');$('abody').innerHTML='';$('gate').hidden=false;$('app').hidden=$('signout').hidden=true};
+window.addEventListener('hashchange',()=>{if(location.hash==='#admin')open()});
+renderPublic();if(location.hash==='#admin')open();
+})();
+</script>
+</body>
+</html>
